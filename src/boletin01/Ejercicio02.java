@@ -1,4 +1,4 @@
-package boletin01;
+package main.java;
 
 import java.util.Scanner;
 

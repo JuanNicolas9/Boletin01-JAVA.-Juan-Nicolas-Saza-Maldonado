@@ -1,10 +1,11 @@
-package boletin01;
+package main.java;
 
-public class prueba {
+import java.util.Scanner;
+
+public class Prueba {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		
 
-	}
-
+}
 }
