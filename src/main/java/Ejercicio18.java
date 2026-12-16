@@ -12,9 +12,9 @@ public class Ejercicio18 {
 		int a = 1, b = 1, c = 0;
 		System.out.println(a);
 		for (int i = 1; i < cantidad; i++) {
-			a = b + c;
+			c = a + b;
+			a = b;
 			b = c;
-			c = i;
 			System.out.println(a);
 		}
 	}
